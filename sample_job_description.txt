@@ -1,0 +1,15 @@
+Job Title: Junior Machine Learning Engineer
+
+We are looking for a junior machine learning engineer with strong Python programming skills and an understanding of machine learning concepts. The candidate should be comfortable with data preprocessing, feature engineering, pandas, NumPy, scikit-learn, and SQL.
+
+Responsibilities:
+- Clean, analyse, and prepare structured datasets.
+- Build and evaluate classification and regression models.
+- Work with machine learning workflows and model evaluation metrics.
+- Collaborate with software engineers and communicate findings clearly.
+
+Required skills:
+Python, SQL, machine learning, pandas, NumPy, scikit-learn, data preprocessing, statistics.
+
+Preferred skills:
+TensorFlow, PyTorch, Git, REST API development, data visualization, and communication.
